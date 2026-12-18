@@ -1,0 +1,4 @@
+recruiter_name,recruiter_email,role,post_url,job_description,email_sent_status,timestamp
+recruiter_name,recruiter_email,role,post_url,job_description,email_sent_status,timestamp
+Alex Johnson,recruiter1@example.com,Java Developer,https://www.linkedin.com/feed/,Urgent req! Looking for Java Developer C2C with Spring Boot and AWS in Texas.,pending,2026-12-18 00:30:00
+Sarah Lee,sarah.recruiting@example.com,Java Developer,https://www.linkedin.com/feed/,Hiring Java Developer C2C with Microservices and PostgreSQL. US based only.,pending,2026-12-18 00:32:00

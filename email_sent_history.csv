@@ -1,0 +1,3 @@
+recruiter_name,recruiter_email,role,post_url,candidate,email_sent_status,timestamp,subject,message_id,followup_count,last_followup_at,replied
+Alex Johnson,recruiter1@example.com,Java Developer,https://www.linkedin.com/feed/,Demo Candidate,dry_run,2026-12-18 00:36:02,C2C Application: Java Developer – Demo Candidate,<179753436279.20748.10589437622622670659@LAPTOP-MMAO39E1>,1,2026-12-18 00:36:07,0
+Sarah Lee,sarah.recruiting@example.com,Java Developer,https://www.linkedin.com/feed/,Demo Candidate,dry_run,2026-12-18 00:36:02,C2C Application: Java Developer – Demo Candidate,<179753436281.20748.858391008248275068@LAPTOP-MMAO39E1>,1,2026-12-18 00:36:07,0
